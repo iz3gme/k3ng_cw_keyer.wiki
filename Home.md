@@ -1,5 +1,5 @@
 # Hardware project
-I'll write better documentation later but as of now here is the hardware projet main info
+I'll write better documentation later but as of now here is the hardware project main info
 
 ## Kicad project
 Complete Kicad project can be downloaded from [here](https://drive.google.com/open?id=1nrj1oAkQLs8AfBncGb3thpF0i2xBJAqQ)
