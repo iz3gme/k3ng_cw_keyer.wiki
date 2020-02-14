@@ -1,7 +1,7 @@
 # Hardware project v 1.0
 The first version of hardware was missing a resistore, as result there where a bad display contrast.
 If you made it you have to add a 8K2 resistor between display pin 3 (VO) and pin 2 (VDD).
-Another option is to remove R8 and place a 10K potentiomenter between display pin 1 (VSS) and pin 2 (VDD) with its cursor connected to display pin 3 (VO) as is in the current v 1.1
+Another option is to remove R8 and place a 10K potentiometer between display pin 1 (VSS) and pin 2 (VDD) with its cursor connected to display pin 3 (VO) as is in the current v 1.1
 
 ## Kicad project v 1.0
 Complete Kicad project can be downloaded from [here](https://drive.google.com/open?id=1nrj1oAkQLs8AfBncGb3thpF0i2xBJAqQ)
