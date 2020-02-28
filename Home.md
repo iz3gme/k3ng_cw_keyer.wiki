@@ -6,7 +6,7 @@ Please note first version of hardware had a bug, if you made it please see [[its
 In this new version (1.1) I replaced R8 with a potentiometer to be able to change display contrast and added power to display backlight
 
 ## Kicad project v 1.1
-Complete Kicad project can be downloaded from ![here](https://drive.google.com/open?id=1UHhRY7Wt_3j-ibQxNPo4WPRNeI028NjW)
+Complete Kicad project can be downloaded from [here](https://drive.google.com/open?id=1UHhRY7Wt_3j-ibQxNPo4WPRNeI028NjW)
 
 ## Schematic v 1.1
 ![Schematic v1 1](https://user-images.githubusercontent.com/53075110/74531884-21a87700-4f2e-11ea-9c01-20e6ca050865.png)
